@@ -1,7 +1,9 @@
 """Five More Minutes: Santa's reindeer, caught napping on the job.
 
-Writes the finished wordless picture (entry.png, 1024x1024) that sits
-beside this script into the output directory the harness provides.
+The finished wordless picture (entry.png, 1024x1024) ships beside this
+script; running it copies that picture, byte for byte, into the output
+directory the harness provides (MAKEFUN_OUTPUT_DIR, default /output),
+creating the directory first when it does not exist yet.
 """
 
 import os
